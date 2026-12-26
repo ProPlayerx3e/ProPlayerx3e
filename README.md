@@ -16,9 +16,7 @@ Python · C++ · C# · Pawn · Git · VS Code
 
 <div align="center">
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=ProPlayerx3e&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ProPlayerx3e&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
-
+  
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ProPlayerx3e&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
