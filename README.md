@@ -23,9 +23,9 @@ Python · C++ · C# · Pawn · Git · VS Code
 
 ### 🐍 contribution snake
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-snake.svg" />
-  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
+  <img alt="github-snake" src="github-snake.svg" />
 </picture>
 
 ---
