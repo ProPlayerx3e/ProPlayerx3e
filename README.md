@@ -20,12 +20,13 @@ Python · C++ · C# · Pawn · Git · VS Code
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ProPlayerx3e&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
+</div>
 
 ### 🐍 contribution snake
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="../output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake.svg" />
 </picture>
 
 ---
