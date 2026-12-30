@@ -16,7 +16,7 @@ Python · C++ · C# · Pawn · Git · VS Code
 
 <div align="center">
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=ProPlayerx3e&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ProPlayerx3e&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
@@ -24,11 +24,10 @@ Python · C++ · C# · Pawn · Git · VS Code
 
 ### 🐍 contribution snake
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github contribution grid snake animation" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ProPlayerx3e/ProPlayerx3e/output/github-contribution-grid-snake.svg" />
 </picture>
-
 
 ---
 
@@ -47,7 +46,7 @@ Python · C++ · C# · Pawn · Git · VS Code
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ProPlayerx3e&style=for-the-badge&color=blueviolet" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=ProPlayerx3e&style=for-the-badge&color=blue" alt="Visitor Count" />
 </p>
 
 ---
