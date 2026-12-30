@@ -1,6 +1,6 @@
 # hi, i'm ProPlayerx3e
 
-i build small tools and mess around with game code. most of my work is in Python, C++, C#, and Pawn (the language behind GTA: San Andreas multiplayer mods). right now i'm leveling up my C++ templates and Python asyncio, and i'm always happy to talk game dev, modding, or tooling.
+i build small tools and mess around with game code. most of my work is in Python, C++, C#, and Pawn (the language behind GTA: San Andreas multiplayer). right now i'm leveling up my C++ templates and Python asyncio, and i'm always happy to talk game dev, modding, or tooling.
 
 ## what i'm into
 - 🔭 tinkering with game mods and small dev tools
